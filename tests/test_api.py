@@ -13,6 +13,9 @@ def client():
 def test_prediccion(client):
     seleccion = json.loads(Path("seleccion.json").read_text())
     respuesta = client.post("/predict", json=EJEMPLO)
+
+
+
     assert respuesta.status_code == 200
     cuerpo = respuesta.json()
     assert cuerpo["unit"] == "mpg"
@@ -23,3 +26,9 @@ def test_prediccion(client):
 def test_entrada_invalida(client, cambio):
     respuesta = client.post("/predict", json={**EJEMPLO, **cambio})
     assert respuesta.status_code == 422
+
+
+def test_potencia_ausente(client):
+    respuesta= client.post("/predict",json={**EJEMPLO,"horsepower":None})
+    assert respuesta.status_code==200
+    assert respuesta.json()["prediction_mpg"]>0
