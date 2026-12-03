@@ -1,0 +1,45 @@
+{
+  "run_id": "7a0ff76f8b7747a4a60ddba963568716",
+  "datos_sha256": "c14b8b855ea7ee86cb9736bf8caaf281c4685ca08826f3eb2acaccaaf40f0d5a",
+  "simulacion": true,
+  "politica": {
+    "n_min": 20,
+    "z_peso_max": 0.5,
+    "hp_ausente_max": 0.1,
+    "mae_max_mpg": 3.0
+  },
+  "escenarios": {
+    "control": {
+      "n": 80,
+      "alertas": [],
+      "z_peso": 0.008351386629746564,
+      "hp_ausente": 0.0125,
+      "mae_mpg": 1.8700000000000003
+    },
+    "peso_sin_etiquetas": {
+      "n": 80,
+      "alertas": [
+        "cambio_peso"
+      ],
+      "z_peso": 1.438122865537373,
+      "hp_ausente": 0.0125,
+      "mae_mpg": null
+    },
+    "error_con:etiquetas": {
+      "n": 80,
+      "alertas": [
+        "rendimiento"
+      ],
+      "z_peso": 0.008351386629746564,
+      "hp_ausente": 0.0125,
+      "mae_mpg": 6.148
+    },
+    "potencia_ausente": {
+      "n": 80,
+      "alertas": [],
+      "z_peso": 0.008351386629746564,
+      "hp_ausente": 0.0125,
+      "mae_mpg": null
+    }
+  }
+}
